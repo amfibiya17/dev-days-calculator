@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./DevDaysCalculator.scss"; // 👈 make sure this import exists
+import "./DevDaysCalculator.scss";
 
 export default function DevDaysCalculator() {
   const [totalWorkingDays, setTotalWorkingDays] = useState(9);
