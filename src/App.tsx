@@ -1,7 +1,7 @@
+import DevDaysCalculator from "./components/DevDaysCalculator";
+
 function App() {
-  return (
-    <div className="p-10 text-2xl font-bold text-green-600">
-      Hello Tailwind!
-    </div>
-  );
+  return <DevDaysCalculator />;
 }
+
+export default App;

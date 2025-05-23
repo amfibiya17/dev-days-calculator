@@ -1,0 +1,124 @@
+.calculator-wrapper {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(to bottom, #f3f3f3, #dcdcdc);
+}
+
+.calculator-container {
+  max-width: 960px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.calculator-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.capacity-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  .input-group {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+
+    label {
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: #555;
+    }
+
+    input {
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+  }
+}
+
+.members-section {
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #444;
+  }
+
+  .member-card {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+  }
+
+  .member-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    .input-group {
+      flex: 1 1 30%;
+      display: flex;
+      flex-direction: column;
+
+      label {
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+      }
+
+      input {
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+
+      &.readonly div {
+        padding: 0.5rem;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.add-row {
+  text-align: center;
+  margin-top: 1.5rem;
+
+  button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #0056b3;
+    }
+  }
+}
+
+.total-dev {
+  margin-top: 2rem;
+  text-align: right;
+  font-size: 1.5rem;
+  font-weight: 600;
+
+  span {
+    color: #007bff;
+  }
+}
