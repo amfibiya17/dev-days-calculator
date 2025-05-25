@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./DevDaysCalculator.scss";
 import CalculatorHeader from "./CalculatorHeader/CalculatorHeader";
+import SettingsGrid from './SettingsGrid/SettingsGrid';
 
 export default function DevDaysCalculator() {
   const [totalWorkingDays, setTotalWorkingDays] = useState(9);
@@ -75,45 +76,12 @@ export default function DevDaysCalculator() {
 
         <CalculatorHeader />
 
-        <div className="settings-grid">
-          {/* Component "TotalWorkingDays" */}
-          <div className="input-group">
-            <label>Total Working Days in Sprint</label>
-            <input
-              type="number"
-              min="0"
-              max="100"
-              value={totalWorkingDays}
-              className={totalWorkingDays === 0 ? "zero" : ""}
-              onChange={(e) => setTotalWorkingDays(Math.max(0, Number(e.target.value)))}
-              onKeyDown={(e) => e.preventDefault()}
-            />
-          </div>
-
-          {/* Component "TotalDevDays" */}
-          <div className="input-group">
-            <label>Total Dev Days per 1 Developer</label>
-            <input
-              type="number"
-              min="0"
-              max="100"
-              value={totalDevDays}
-              className={totalWorkingDays === 0 ? "zero" : ""}
-              onChange={(e) =>
-                setTotalDevDays(Math.min(100, Math.max(0, Number(e.target.value))))
-              }
-              //onKeyDown={(e) => e.preventDefault()}
-            />
-          </div>
-
-          {/* Component "ValidationError" */}
-          {totalDevDays > totalWorkingDays && (
-            <div className="alert-warning">
-              <span className="circle-icon">!</span>
-              Total Working Days should be equal to or more than Total Dev Days per 1 Developer
-            </div>
-          )}
-        </div>
+        <SettingsGrid
+          totalWorkingDays={totalWorkingDays}
+          totalDevDays={totalDevDays}
+          setTotalWorkingDays={setTotalWorkingDays}
+          setTotalDevDays={setTotalDevDays}
+        />
 
         <div className="members-grid">
 

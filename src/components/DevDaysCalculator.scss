@@ -38,33 +38,33 @@
 // }
 
 /* === Settings Grid === */
-.settings-grid {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 2rem;
-  flex-wrap: wrap;
+// .settings-grid {
+//   display: flex;
+//   gap: 1rem;
+//   margin-bottom: 2rem;
+//   flex-wrap: wrap;
 
-  .input-group {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
+//   .input-group {
+//     flex: 1;
+//     display: flex;
+//     flex-direction: column;
 
-    label {
-      font-size: 0.8rem;
-      color: #555;
-      margin-bottom: 0.4rem;
-    }
+//     label {
+//       font-size: 0.8rem;
+//       color: #555;
+//       margin-bottom: 0.4rem;
+//     }
 
-    input {
-      padding: 0.6rem;
-      height: 44px;
-      border: 1px solid #ccc;
-      font-size: 1.2rem;
-      font-family: inherit;
-      box-sizing: border-box;
-    }
-  }
-}
+//     input {
+//       padding: 0.6rem;
+//       height: 44px;
+//       border: 1px solid #ccc;
+//       font-size: 1.2rem;
+//       font-family: inherit;
+//       box-sizing: border-box;
+//     }
+//   }
+// }
 
 /* === Members Grid === */
 .members-grid {
@@ -211,27 +211,27 @@ input[type="text"] {
   color: #ccc !important;
 }
 
-.alert-warning {
-  color: #cd2113;
-  font-size: 0.70rem;
-  display: flex;
-}
+// .alert-warning {
+//   color: #cd2113;
+//   font-size: 0.70rem;
+//   display: flex;
+// }
 
-.circle-icon {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  width: 16px;
-  height: 15px;
-  background-color: #cd2113;
-  color: white;
-  border-radius: 50%;
-  font-weight: bold;
-  font-size: 1rem;
-  margin-right: 0.3rem;
-  margin-left: 0.1rem;;
-  font-family: sans-serif;
-}
+// .circle-icon {
+//   display: inline-flex;
+//   justify-content: center;
+//   align-items: center;
+//   width: 16px;
+//   height: 15px;
+//   background-color: #cd2113;
+//   color: white;
+//   border-radius: 50%;
+//   font-weight: bold;
+//   font-size: 1rem;
+//   margin-right: 0.3rem;
+//   margin-left: 0.1rem;;
+//   font-family: sans-serif;
+// }
 
 /* === Mobile Responsiveness === */
 @media (max-width: 600px) {
