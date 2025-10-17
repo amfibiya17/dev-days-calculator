@@ -4,8 +4,8 @@ import CalculatorHeader from "./CalculatorHeader/CalculatorHeader";
 import SettingsGrid from './SettingsGrid/SettingsGrid';
 
 export default function DevDaysCalculator() {
-  const [totalWorkingDays, setTotalWorkingDays] = useState(9);
-  const [totalDevDays, setTotalDevDays] = useState(5);
+  const [totalWorkingDays, setTotalWorkingDays] = useState(10);
+  const [totalDevDays, setTotalDevDays] = useState(7);
   const [members, setMembers] = useState(
     Array.from({ length: 3 }, () => ({ name: "", workingDays: 0 }))
   );
@@ -21,22 +21,6 @@ export default function DevDaysCalculator() {
     };
     setMembers(updated);
   };
-
-  // Function to update a new member and ensure working days do not exceed total working days
-  //   const updateMember = (
-  //   index: number,
-  //   field: "name" | "workingDays",
-  //   value: string | number
-  // ) => {
-  //   const updated = [...members];
-  //   if (field === "workingDays") {
-  //     const parsed = Math.max(0, Number(value));
-  //     updated[index].workingDays = Math.min(parsed, totalWorkingDays);
-  //   } else {
-  //     updated[index].name = value as string;
-  //   }
-  //   setMembers(updated);
-  // };
 
   // Function to add a new member
   const addMember = () => {
@@ -55,11 +39,6 @@ export default function DevDaysCalculator() {
     if (totalWorkingDays === 0 || totalDevDays > totalWorkingDays) return "0.0";
     return ((workingDays / totalWorkingDays) * totalDevDays).toFixed(1);
   };
-  
-  // const calculateDevDays = (workingDays: number) => {
-  //   if (totalWorkingDays === 0) return "0.0";
-  //   return ((workingDays / totalWorkingDays) * totalDevDays).toFixed(1);
-  // };
 
   // Calculate total Dev Days based on all members' working days
   const total = (totalWorkingDays === 0 || totalDevDays > totalWorkingDays)
